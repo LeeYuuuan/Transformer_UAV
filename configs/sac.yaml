@@ -1,0 +1,24 @@
+sac:
+  gamma: 0.99
+  tau: 0.005
+  alpha: 0.2
+  reward_scale: 0.01
+  max_grad_norm: 1.0
+  actor_lr: 0.0001
+  critic_lr: 0.0001
+  batch_size: 64
+  buffer_capacity: 200000
+
+  train:
+    num_episodes: 200
+    save_interval_episodes: 1
+    eval_interval_episodes: 1
+    eval_episodes: 1
+
+    start_env_steps: 5000
+    update_after: 5000
+    update_every: 1
+    updates_per_step: 1
+
+    min_serving: 2
+    max_serving: null
